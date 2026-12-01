@@ -135,7 +135,7 @@ The launcher has its own ScreenGui so it can sit at the top of the viewport with
 Host `KepAroya.lua` at a raw URL and load it:
 
 ```lua
-local url = "https://raw.githubusercontent.com/<user>/<repo>/main/KepAroyaUI/KepAroya.lua?v="
+local url = "https://raw.githubusercontent.com/emorimadotgay/KepAroyaUI/refs/heads/main/KepAroya.lua?v="
     .. tostring(os.time())
 
 loadstring(game:HttpGet(url))()
